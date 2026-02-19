@@ -1,4 +1,4 @@
-# CryptoNow 🚀
+# CryptoNow
 
 Aplikasi web sederhana untuk memantau harga aset kripto secara *real-time* (Bitcoin, Ethereum, & Tether Gold) dalam mata uang Rupiah (IDR).
 
