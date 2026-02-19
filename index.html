@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoNow - Live Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>CryptoNow </h1>
+            <p>Pantau harga pasar secara real-time</p>
+        </header>
+
+        <div id="status-message"></div>
+
+        <div class="cards-container">
+            <div class="card">
+                <h2>Bitcoin (BTC)</h2>
+                <p class="price" id="btc-price">Rp -</p>
+            </div>
+
+            <div class="card">
+                <h2>Ethereum (ETH)</h2>
+                <p class="price" id="eth-price">Rp -</p>
+            </div>
+
+            <div class="card">
+                <h2>XAUT</h2>
+                <p class="price" id="xaut-price">Rp -</p>
+            </div>
+        </div>
+
+        <button id="btn-refresh">Update Harga</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
